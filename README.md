@@ -112,7 +112,7 @@
 
 | Repository owner                            | Repository                                                                                          | Live Link | Stars                                                                                                                                                                                                            |
 | ------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [karlhadwen](https://github.com/karlhadwen) | [todoist](https://github.com/karlhadwen/todoist) ⭐ 1,390 \| 🐛 22 \| 🌐 JavaScript \| 📅 2023-12-07 |           | [![GitHub stars](https://img.shields.io/github/stars/karlhadwen/todoist.svg?style=social\&label=Star\&maxAge=2592000)](https://github.com/karlhadwen/todoist) ⭐ 1,390 \| 🐛 22 \| 🌐 JavaScript \| 📅 2023-12-07 |
+| [karlhadwen](https://github.com/karlhadwen) | [todoist](https://github.com/karlhadwen/todoist) ⭐ 1,389 \| 🐛 22 \| 🌐 JavaScript \| 📅 2023-12-07 |           | [![GitHub stars](https://img.shields.io/github/stars/karlhadwen/todoist.svg?style=social\&label=Star\&maxAge=2592000)](https://github.com/karlhadwen/todoist) ⭐ 1,389 \| 🐛 22 \| 🌐 JavaScript \| 📅 2023-12-07 |
 
 ***
 
@@ -181,7 +181,7 @@
 
 | Repository owner                    | Repository                                                                                      | Live Link                      | Stars                                                                                                                                            |
 | ----------------------------------- | ----------------------------------------------------------------------------------------------- | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [subnub](https://github.com/subnub) | [myDrive](https://github.com/subnub/myDrive) ⭐ 4,224 \| 🐛 31 \| 🌐 TypeScript \| 📅 2026-09-11 | <https://mydrive-storage.com/> | [![GitHub stars](https://img.shields.io/github/stars/subnub/myDrive.svg?style=social\&label=Star\&maxAge=2592000)](https://mydrive-storage.com/) |
+| [subnub](https://github.com/subnub) | [myDrive](https://github.com/subnub/myDrive) ⭐ 4,225 \| 🐛 31 \| 🌐 TypeScript \| 📅 2026-09-11 | <https://mydrive-storage.com/> | [![GitHub stars](https://img.shields.io/github/stars/subnub/myDrive.svg?style=social\&label=Star\&maxAge=2592000)](https://mydrive-storage.com/) |
 
 ***
 
@@ -191,7 +191,7 @@
 
 | Repository owner                        | Repository                                                                                                | Live Link                    | Stars                                                                                                                                                                                                               |
 | --------------------------------------- | --------------------------------------------------------------------------------------------------------- | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [oldboyxx](https://github.com/oldboyxx) | [jira\_clone](https://github.com/oldboyxx/jira_clone) ⭐ 11,060 \| 🐛 10 \| 🌐 JavaScript \| 📅 2024-06-20 | <https://jira.ivorreic.com/> | [![GitHub stars](https://img.shields.io/github/stars/oldboyxx/jira_clone.svg?style=social\&label=Star\&maxAge=2592000)](https://github.com/oldboyxx/jira_clone) ⭐ 11,060 \| 🐛 10 \| 🌐 JavaScript \| 📅 2024-06-20 |
+| [oldboyxx](https://github.com/oldboyxx) | [jira\_clone](https://github.com/oldboyxx/jira_clone) ⭐ 11,061 \| 🐛 10 \| 🌐 JavaScript \| 📅 2024-06-20 | <https://jira.ivorreic.com/> | [![GitHub stars](https://img.shields.io/github/stars/oldboyxx/jira_clone.svg?style=social\&label=Star\&maxAge=2592000)](https://github.com/oldboyxx/jira_clone) ⭐ 11,061 \| 🐛 10 \| 🌐 JavaScript \| 📅 2024-06-20 |
 
 ***
 
@@ -203,7 +203,7 @@
 
 | Repository owner                            | Repository                                                                                                 | Live Link                          | Stars                                                                                                                                                                                                                   |
 | ------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [calebnance](https://github.com/calebnance) | [expo-spotify](https://github.com/calebnance/expo-spotify) ⭐ 615 \| 🐛 6 \| 🌐 JavaScript \| 📅 2023-04-05 | <https://expo-spotify.vercel.app/> | [![GitHub stars](https://img.shields.io/github/stars/calebnance/expo-spotify.svg?style=social\&label=Star\&maxAge=2592000)](https://github.com/calebnance/expo-spotify) ⭐ 615 \| 🐛 6 \| 🌐 JavaScript \| 📅 2023-04-05 |
+| [calebnance](https://github.com/calebnance) | [expo-spotify](https://github.com/calebnance/expo-spotify) ⭐ 616 \| 🐛 6 \| 🌐 JavaScript \| 📅 2023-04-05 | <https://expo-spotify.vercel.app/> | [![GitHub stars](https://img.shields.io/github/stars/calebnance/expo-spotify.svg?style=social\&label=Star\&maxAge=2592000)](https://github.com/calebnance/expo-spotify) ⭐ 616 \| 🐛 6 \| 🌐 JavaScript \| 📅 2023-04-05 |
 
 ***
 
@@ -273,4 +273,4 @@ read [contributing.md](contributing.md) before make any changes.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
