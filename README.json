@@ -873,7 +873,7 @@
                 "open_issues": 31,
                 "owner": "subnub",
                 "repo": "myDrive",
-                "stars": 4225,
+                "stars": 4224,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:45:41.657Z"
@@ -1033,7 +1033,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T00:18:50.593Z",
+    "last_updated": "2026-12-01T08:32:03.210Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of AWESOME clones made with react,vue,svelte",
